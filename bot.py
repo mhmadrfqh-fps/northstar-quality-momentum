@@ -82,6 +82,7 @@ def api_request(base_url: str, api_key: str, method: str, path: str,
         "Accept": "application/json",
         "Content-Type": "application/json",
         "Authorization": f"Bearer {api_key}",
+        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) northstar-bot/1.0",
     })
     try:
         with urlopen(req, timeout=30) as resp:

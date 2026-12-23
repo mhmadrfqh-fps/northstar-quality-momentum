@@ -72,6 +72,7 @@ def post_order(base_url: str, api_key: str, payload: dict) -> dict:
             "Accept": "application/json",
             "Content-Type": "application/json",
             "Authorization": f"Bearer {api_key}",
+            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) northstar-bind/1.0",
         },
     )
     try:
