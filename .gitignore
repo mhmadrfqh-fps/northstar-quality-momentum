@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.northstar-state.json
+*state*.json
+.env
